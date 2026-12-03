@@ -3086,5 +3086,283 @@
   ],
   "poster": "/demos/posters/2123174205306908806.webp",
   "posterTime": 15
+ },
+ {
+  "id": "2123924261500846234",
+  "category": "Animations/Videos",
+  "title": "earshot v1: coding agents render sound effects in code",
+  "created_at": "2026-11-20T23:39:39.000Z",
+  "likes": 1627,
+  "reposts": 72,
+  "views": 59075,
+  "post_url": "https://x.com/LexnLin/status/2123924261500846234",
+  "text": "Today I'm launching earshot v1\n\nYour coding agent can now make its own sound effects! You can just prompt and earshot will render the sound in code on your laptop\n\nThis works really well for games, animations, videos and a lot more!\n\nnpx skills add Leonxlnx/earshot\n\nsound on :) https://t.co/GZphKFCGBd",
+  "links": [
+   "https://github.com/Leonxlnx/earshot",
+   "https://leonxlnx.github.io/earshot-site/"
+  ],
+  "related_posts": [
+   "https://x.com/i/status/2123924264395088368"
+  ],
+  "media": [
+   {
+    "type": "video",
+    "image": "https://pbs.twimg.com/amplify_video_thumb/2123915530465681408/img/MGMXGwqlMayjeBQ_.jpg",
+    "video": "https://video.twimg.com/amplify_video/2123915530465681408/vid/avc1/1920x1080/yS6ShJP0-bV8ck5U.mp4"
+   }
+  ],
+  "tools": [],
+  "poster": "/demos/posters/2123924261500846234.webp",
+  "posterTime": 15
+ },
+ {
+  "id": "2128490194730905693",
+  "category": "Web/Interactive",
+  "title": "Website and app designs made with Gestalt",
+  "created_at": "2026-12-03T14:03:02.000Z",
+  "likes": 1157,
+  "reposts": 22,
+  "views": 78267,
+  "post_url": "https://x.com/LexnLin/status/2128490194730905693",
+  "text": "This Gestalt model is something else man. Really really impressive \n\nFinally a model which is GOOD at design https://t.co/EhgPvdnLxQ https://t.co/DxSIJg2ooU",
+  "links": [],
+  "related_posts": [],
+  "media": [
+   {
+    "type": "photo",
+    "image": "https://pbs.twimg.com/media/HYnqiY6WIAAdQ7D.jpg"
+   },
+   {
+    "type": "photo",
+    "image": "https://pbs.twimg.com/media/HYnqiq4WcAA1aY3.jpg"
+   },
+   {
+    "type": "photo",
+    "image": "https://pbs.twimg.com/media/HYnqi65XMAAJYu8.jpg"
+   },
+   {
+    "type": "photo",
+    "image": "https://pbs.twimg.com/media/HYnqjQ5XoAEpbfl.jpg"
+   }
+  ],
+  "tools": []
+ },
+ {
+  "id": "2127079135919100258",
+  "category": "Animations/Videos",
+  "title": "Cinetic 2 launch film, skill for launch videos from code",
+  "created_at": "2026-11-29T16:35:59.000Z",
+  "likes": 935,
+  "reposts": 54,
+  "views": 103777,
+  "post_url": "https://x.com/LexnLin/status/2127079135919100258",
+  "text": "Today I'm launching Cinetic 2\n\nIt's a skill for your agents to create launch videos from code.\n\nYou just have to say what you want and it will create the video from a set of pre-made animations with sfx+a soundtrack, it will also check its work and fix remaining issues.\n\nThis was built with it: https://t.co/V129jGMR9F",
+  "links": [
+   "https://github.com/Leonxlnx/cinetic"
+  ],
+  "related_posts": [
+   "https://x.com/i/status/2127079138171253147",
+   "https://x.com/i/status/2127157218126487897",
+   "https://x.com/i/status/2126090947633233947",
+   "https://x.com/i/status/2124542965825855606"
+  ],
+  "media": [
+   {
+    "type": "video",
+    "image": "https://pbs.twimg.com/amplify_video_thumb/2127070707439792128/img/fpmIpP-3BWqef0YT.jpg",
+    "video": "https://video.twimg.com/amplify_video/2127070707439792128/vid/avc1/1920x1080/56JeK3rsVvwHHCEu.mp4"
+   }
+  ],
+  "tools": []
+ },
+ {
+  "id": "2124662724219068510",
+  "category": "Web/Interactive",
+  "title": "TasteSkill oneshot comparison vs no skill, Opus 5.5 high",
+  "created_at": "2026-11-23T00:34:02.000Z",
+  "likes": 608,
+  "reposts": 14,
+  "views": 28703,
+  "post_url": "https://x.com/LexnLin/status/2124662724219068510",
+  "text": "Comparison oneshot using the new tasteskill that is coming soon vs. with no skill\n\nOpus 5.5 high https://t.co/yebA0Ub5x6 https://t.co/TawCUYoFdP",
+  "links": [],
+  "related_posts": [
+   "https://x.com/i/status/2125320329417625716"
+  ],
+  "media": [
+   {
+    "type": "video",
+    "image": "https://pbs.twimg.com/amplify_video_thumb/2124662345657958400/img/qmvRKcoB7hgbTtMR.jpg",
+    "video": "https://video.twimg.com/amplify_video/2124662345657958400/vid/avc1/1688x1032/P-MkKZjQ3T0UJNSE.mp4"
+   }
+  ],
+  "tools": [
+   "Claude"
+  ]
+ },
+ {
+  "id": "2124247758483640809",
+  "category": "Other",
+  "title": "Five procedural scenes in Blender by GPT 6.2 Astra, all code",
+  "created_at": "2026-11-21T21:05:06.000Z",
+  "likes": 233,
+  "reposts": 5,
+  "views": 11712,
+  "post_url": "https://x.com/LexnLin/status/2124247758483640809",
+  "text": "Astra 6.2 is REALLY good with 3D \nEverything is made from scratch in code and then rendered in Blender\n\n(no image gen or assets used) https://t.co/D0nhkdpp6Z https://t.co/yKTwxTYtSw",
+  "links": [
+   "https://github.com/Leonxlnx/five-scenes-in-code"
+  ],
+  "related_posts": [],
+  "media": [
+   {
+    "type": "photo",
+    "image": "https://pbs.twimg.com/media/HXrXiQxWoAABkJ7.jpg"
+   },
+   {
+    "type": "photo",
+    "image": "https://pbs.twimg.com/media/HXrXjO8WcAADkf7.jpg"
+   },
+   {
+    "type": "photo",
+    "image": "https://pbs.twimg.com/media/HXrXkHqXsAAZ9pi.jpg"
+   },
+   {
+    "type": "photo",
+    "image": "https://pbs.twimg.com/media/HXrXl6oW4AAXj01.jpg"
+   },
+   {
+    "type": "photo",
+    "image": "https://pbs.twimg.com/media/HXrXvJIXcAMpFbg.jpg"
+   }
+  ],
+  "tools": [
+   "Codex"
+  ]
+ },
+ {
+  "id": "2126434150089736588",
+  "category": "Web/Interactive",
+  "title": "Glide: liquid glass sidebar for Windows by Opus 5.5",
+  "created_at": "2026-11-27T21:53:03.000Z",
+  "likes": 232,
+  "reposts": 10,
+  "views": 11628,
+  "post_url": "https://x.com/LexnLin/status/2126434150089736588",
+  "text": "I made a liquid glass sidebar for Windows a while ago. I've been using this a lot so I decided to share it:\n\nIt's a tiny pill on the edge of your screen and it includes your clipboard history, screenshot and record buttons, your latest captures, a file shelf, todos and what's playing\n\nbuilt with Opus 5.5 + it's open source \nhttps://t.co/s5esADwV1l https://t.co/Zp650uToZP",
+  "links": [
+   "https://github.com/Leonxlnx/glide"
+  ],
+  "related_posts": [
+   "https://x.com/i/status/2126434155898749022"
+  ],
+  "media": [
+   {
+    "type": "video",
+    "image": "https://pbs.twimg.com/amplify_video_thumb/2126414002292957184/img/R5gUekQhbBCn7PZS.jpg",
+    "video": "https://video.twimg.com/amplify_video/2126414002292957184/vid/avc1/1920x1080/GjKUpsRoNaAvRJHi.mp4"
+   }
+  ],
+  "tools": [
+   "Claude"
+  ]
+ },
+ {
+  "id": "2128153123193495954",
+  "category": "Animations/Videos",
+  "title": "Mont Saint-Michel in three.js by Opus 5.5, all code",
+  "created_at": "2026-12-02T15:43:38.000Z",
+  "likes": 193,
+  "reposts": 8,
+  "views": 7336,
+  "post_url": "https://x.com/LexnLin/status/2128153123193495954",
+  "text": "Mont Saint-Michel -- Opus 5.5 https://t.co/jCnEZoepZB",
+  "links": [
+   "https://github.com/Leonxlnx/mont-saint-michel"
+  ],
+  "related_posts": [
+   "https://x.com/i/status/2128153125626552792"
+  ],
+  "media": [
+   {
+    "type": "video",
+    "image": "https://pbs.twimg.com/amplify_video_thumb/2128152871191330816/img/IOUU2pC30XqHyxJz.jpg",
+    "video": "https://video.twimg.com/amplify_video/2128152871191330816/vid/avc1/1920x1080/IfbaowaYdwhB4jeP.mp4"
+   }
+  ],
+  "tools": [
+   "Claude"
+  ]
+ },
+ {
+  "id": "2127485648575529155",
+  "category": "Animations/Videos",
+  "title": "Paperplanes animation made with Sonnet 5.5",
+  "created_at": "2026-11-30T19:31:20.000Z",
+  "likes": 162,
+  "reposts": 3,
+  "views": 7890,
+  "post_url": "https://x.com/LexnLin/status/2127485648575529155",
+  "text": "Paperplanes animation made with Sonnet 5.5, maybe it's routing to Sonnet 5.6 👀 https://t.co/syEolcFRzy",
+  "links": [],
+  "related_posts": [],
+  "media": [
+   {
+    "type": "video",
+    "image": "https://pbs.twimg.com/amplify_video_thumb/2127484908343836674/img/YWDRGrL-1Rg_8E_K.jpg",
+    "video": "https://video.twimg.com/amplify_video/2127484908343836674/vid/avc1/1920x1080/i9R3M02ZUElZn02e.mp4"
+   }
+  ],
+  "tools": [
+   "Claude"
+  ]
+ },
+ {
+  "id": "2123491504882626581",
+  "category": "Animations/Videos",
+  "title": "A metal cube unfolds into a cafe racer, Blender Python film",
+  "created_at": "2026-11-19T19:00:01.000Z",
+  "likes": 90,
+  "reposts": 0,
+  "views": 5454,
+  "post_url": "https://x.com/LexnLin/status/2123491504882626581",
+  "text": "Turning a cube into a motorbike https://t.co/e3DOO9pF42",
+  "links": [
+   "https://github.com/Leonxlnx/cube-to-cafe-racer"
+  ],
+  "related_posts": [
+   "https://x.com/i/status/2123491505218216304"
+  ],
+  "media": [
+   {
+    "type": "video",
+    "image": "https://pbs.twimg.com/amplify_video_thumb/2123186680786046976/img/Mm5doJGA1GyOAXTE.jpg",
+    "video": "https://video.twimg.com/amplify_video/2123186680786046976/vid/avc1/1920x1080/i7pUMzgcPYTzfCa2.mp4"
+   }
+  ],
+  "tools": []
+ },
+ {
+  "id": "2127568367234212160",
+  "category": "Animations/Videos",
+  "title": "Colors and city animation by Sonnet 5.5",
+  "created_at": "2026-12-01T01:00:01.000Z",
+  "likes": 80,
+  "reposts": 0,
+  "views": 4497,
+  "post_url": "https://x.com/LexnLin/status/2127568367234212160",
+  "text": "Claude Sonnet 5.5 experiment, colors & city https://t.co/kBTiIXNqtd https://t.co/X7a4UklSIW",
+  "links": [],
+  "related_posts": [],
+  "media": [
+   {
+    "type": "video",
+    "image": "https://pbs.twimg.com/amplify_video_thumb/2127494036562845696/img/L6acKiivl2bu-fO9.jpg",
+    "video": "https://video.twimg.com/amplify_video/2127494036562845696/vid/avc1/1920x1080/X0fEi_QPLY84EbRP.mp4"
+   }
+  ],
+  "tools": [
+   "Claude"
+  ]
  }
 ]
