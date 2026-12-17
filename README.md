@@ -3,14 +3,12 @@
 Leon Lin's personal site ([@LexnLin](https://x.com/LexnLin) · [GitHub](https://github.com/Leonxlnx)).
 
 - `/` is the portfolio, one section component each in `src/components/home`:
-  - **Intro**: the hero, on paper. His name, and a collage that rises piece by piece from below the screen: Leon seen
-    from behind as a black silhouette, the three models he builds with as glass tiles round his head, his laptop with
-    TasteCode open, the Frauenkirche, a tablet of photographs, his guitar and a football (all in `public/home/v2`).
-    Nothing on the site reacts to hover. With motion allowed and a hero that fits the screen, `src/scripts/intro.ts`
-    pins the hero and the about section as one stage: scrolling, the photographs leave and the tiles come up beside
-    the about text as one cluster, with two photographs behind it. On phones and short screens the about section
-    simply follows. Wheel scrolling glides (Lenis, `src/scripts/smooth.ts`) on mouse and trackpad; touch keeps the
-    browser's own scrolling.
+  - **Intro**: the hero, on paper. His name, where he is, and one line about the work. Nothing on the site reacts to
+    hover. With motion allowed and a hero that fits the screen, `src/scripts/intro.ts` pins the hero and the about
+    section as one stage: scrolling, the hero leaves and the about text comes up beside the model tiles, with two
+    photographs behind them (the Gehrenspitze and the Frauenkirche, in `public/home/v2`). On phones and short screens
+    the about section simply follows. Wheel scrolling glides (Lenis, `src/scripts/smooth.ts`) on mouse and trackpad;
+    touch keeps the browser's own scrolling.
   - **Taste Skill**: what it is, live stars and installs as odometers, the install command, and a band of pages
     agents built with it that slides with the scroll.
   - **TasteCode**, **earshot**, **cinetic**: one short section each on the dark ground. The TasteCode window stands up
@@ -74,13 +72,11 @@ The homepage reel shows the demos' own posters in grey, at sizes that stay sharp
 in `public/demos/posters` have a 720 px copy next to them). On `/demos` the cards play X's 720p or 360p cuts of
 each video from `data/previews.json` (written by `node scripts/previews.mjs`), not the full-size files.
 
-The hero and about pictures in `public/home/v2` are cut from CC0 photographs (Wikimedia Commons, Unsplash's CC0
-years, rawpixel and the WordPress photo directory) and need no credit: the silhouette (Tim Marshall), the laptop
-(Pineapple Supply Co., with TasteCode composited into its screen), the tablet (彭家杰, with three photographs on it), the
-Gehrenspitze in Tyrol (Wilfredor) and the Frauenkirche (Christoph Braun). All are grey with one shared tone curve. Each
-has smaller copies beside it for phones (`-sm`, and `-md` for the two about photographs); replace a picture together
-with its copies, same names and sizes. A pause button in the corner stops everything that moves on its own: the reel,
-the films and the waveform; on `/demos` its own button stops the playing cards.
+The about photographs in `public/home/v2` are cut from CC0 photographs (Wikimedia Commons) and need no credit: the
+Gehrenspitze in Tyrol (Wilfredor) and the Frauenkirche (Christoph Braun). Both are grey with one shared tone curve.
+Each has smaller copies beside it for phones (`-sm` and `-md`); replace a picture together with its copies, same
+names and sizes. A pause button in the corner stops everything that moves on its own: the reel, the films and the
+waveform; on `/demos` its own button stops the playing cards.
 
 ## Updating the demos
 
