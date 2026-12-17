@@ -516,15 +516,16 @@ const PANELS = [
   }
 
   /* Phones and narrow tablets: Munich and the nav, the name across the width, then the
-     intro a short way under it. The open paper sits below, not between them. */
+     intro a short way under it. The hero is only as tall as that, so the about section
+     follows on the same screen instead of sitting under a blank viewport. */
   @media (max-width: 860px), (max-aspect-ratio: 4/5) {
     .hero {
-      grid-template-rows: auto auto auto minmax(2.5rem, 1fr);
-      grid-template-areas: "nav" "name" "text" ".";
+      grid-template-rows: auto auto auto;
+      grid-template-areas: "nav" "name" "text";
       align-content: start;
       height: auto;
-      min-height: 100svh;
-      padding-bottom: clamp(1.5rem, 4vh, 2.5rem);
+      min-height: 0;
+      padding-bottom: 0;
     }
     .hero-top,
     .aside,
