@@ -22,8 +22,8 @@ let paused = false;
 
 /* ------------------------------------------------------------------ pause */
 
-// One button pauses everything that moves on its own: the reel, the films, the waveform and the
-// collage (WCAG 2.2.2). Its name stays "Pause …" and aria-pressed carries the state.
+// One button pauses everything that moves on its own: the reel, the films and the waveform
+// (WCAG 2.2.2). Its name stays "Pause …" and aria-pressed carries the state.
 const motionButton = document.querySelector<HTMLButtonElement>(".motion");
 if (motionButton && !reducedMotion) {
   motionButton.hidden = false;
@@ -35,8 +35,8 @@ if (motionButton && !reducedMotion) {
     icon.setAttribute("href", paused ? "#i-play" : "#i-pause");
   });
   // It shows only while something that moves for longer than five seconds is on screen: the
-  // waveform, a film or the reel (.has-motion). The collage settles within five seconds, so the
-  // hero and about need none. Without an observer it simply stays.
+  // waveform, a film or the reel (.has-motion). The hero and about need none. Without an
+  // observer it simply stays.
   const moving = document.querySelectorAll("[data-listen], [data-film], .reel");
   if ("IntersectionObserver" in window) {
     const seen = new Set<Element>();

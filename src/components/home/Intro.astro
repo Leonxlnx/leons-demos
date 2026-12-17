@@ -1,11 +1,9 @@
 ---
 /*
- * The hero and the about section, one scene. The hero is his name and one picture: his laptop
- * with TasteCode open, and the three models he builds with rising behind it as glass tiles. With
- * motion allowed and a screen the hero fits, intro.ts pins the two as one stage: scrolling, the
- * hero leaves, the laptop drops away and the tiles come up beside the about text as one cluster,
- * thick and turned. Without the script the about section simply follows the hero, with its own
- * still tiles.
+ * The hero and the about section, one scene. The hero is his name and one line about the work.
+ * With motion allowed and a screen the hero fits, intro.ts pins the two as one stage: scrolling,
+ * the hero leaves and the about text comes up with the photographs and the model tiles beside
+ * it. Without the script the about section simply follows the hero, with its own still tiles.
  */
 import { existsSync } from "node:fs";
 import { join } from "node:path";
@@ -17,47 +15,9 @@ interface Props {
 }
 const { email } = Astro.props;
 
-interface Piece {
-  id: string;
-  kind: "tile" | "cut";
-  /** Desktop place in the 1000x600 collage, in percent: left, top, width; rotation in degrees. */
-  d: [number, number, number, number];
-  /** Stacked place in the 1000x1000 collage; on phones only 11-89% of its width is on screen. */
-  m: [number, number, number, number];
-  /** Stacking: behind the figure (1, 2) or in front of it (4, 5). */
-  layer: number;
-  /** A turn in depth for flat photographs, so they face the figure. */
-  tilt?: number;
-  tile?: { icon: "claude" | "openai" | "gemini"; name: string; rx: number; ry: number };
-  img?: { src: string; srcset?: string; w: number; h: number; alt: string };
-}
-
-// Photographs (public/home/v2, transparent, greyscale, one shared tone curve). A missing file
-// drops its piece.
+// Photographs (public/home/v2, greyscale, one shared tone curve). A missing file drops its panel.
 const v2 = (file: string) => existsSync(join(process.cwd(), "public", "home", "v2", file));
-// Each has a small file (sm: its width) for phones.
-const CUT = {
-  laptop: { w: 1397, h: 1113, sm: 640, alt: "TasteCode, Leon's desktop app for coding agents, open on a laptop" },
-};
-const cut = (id: keyof typeof CUT) => {
-  if (!v2(`${id}.webp`)) return undefined;
-  const { sm, ...img } = CUT[id];
-  const srcset = v2(`${id}-sm.webp`) ? `/home/v2/${id}-sm.webp ${sm}w, /home/v2/${id}.webp ${img.w}w` : undefined;
-  return { src: `/home/v2/${id}.webp`, srcset, ...img };
-};
-/** Drawn width of a collage piece: a share of the stacked collage (56rem at most) or of the wide one. */
 const STACKED = "(max-width: 860px) or (max-aspect-ratio: 4/5)";
-const sizes = (desktop: number, phone: number) => `${STACKED} calc(min(100vw, 56rem) * ${phone / 100}), calc(min(100vw, 1500px) * ${desktop / 100})`;
-
-// The laptop stands in the middle; the tiles rise behind its lid, Claude in the centre and a little
-// higher, ChatGPT and Gemini leaning in from either side.
-const ALL: Piece[] = [
-  { id: "claude", kind: "tile", d: [39.5, 0, 21, -3], m: [36.5, 10, 27, -3], layer: 1, tile: { icon: "claude", name: "Claude", rx: 14, ry: 0 } },
-  { id: "openai", kind: "tile", d: [21.5, 6, 19, -10], m: [12, 18, 25, -10], layer: 2, tile: { icon: "openai", name: "ChatGPT", rx: 10, ry: 24 } },
-  { id: "gemini", kind: "tile", d: [59.5, 4, 19, 9], m: [63, 16, 25, 9], layer: 2, tile: { icon: "gemini", name: "Gemini", rx: 10, ry: -24 } },
-  { id: "laptop", kind: "cut", d: [25, 33, 50, 0], m: [9, 34, 82, 0], layer: 3, img: cut("laptop") },
-];
-const PIECES = ALL.filter((p) => p.kind === "tile" || p.img);
 
 /** About tiles, one cluster: place in the models box (left, top, width in percent), tilt in degrees, stacking. */
 const MODELS = [
@@ -83,24 +43,6 @@ const PANELS = [
       .filter(Boolean)
       .join(", "),
   }));
-
-// Entrance order: the tiles round his head first, then what stands behind him, then the front.
-const order = ["laptop", "claude", "openai", "gemini"];
-const style = (p: Piece) =>
-  [
-    `--x:${p.d[0]}%`,
-    `--y:${p.d[1]}%`,
-    `--w:${p.d[2]}%`,
-    `--r:${p.d[3]}deg`,
-    `--mx:${p.m[0]}%`,
-    `--my:${p.m[1]}%`,
-    `--mw:${p.m[2]}%`,
-    `--mr:${p.m[3]}deg`,
-    `--z:${p.layer}`,
-    `--i:${order.indexOf(p.id) + 1}`,
-    `--tilt:${p.tilt ?? 0}deg`,
-    p.img ? `--ar:${p.img.w}/${p.img.h}` : "--ar:1",
-  ].join(";");
 ---
 
 <div class="intro" data-intro>
@@ -137,56 +79,6 @@ const style = (p: Piece) =>
               </a>
             </div>
           </div>
-        </div>
-      </div>
-
-      <div class="hero-body">
-        <div class="collage" data-collage>
-          {
-            PIECES.map((p) => (
-              <figure
-                class:list={["piece", `is-${p.kind}`, p.tilt && "is-tilted"]}
-                style={style(p)}
-                data-piece={p.id}
-                aria-hidden={p.kind === "tile" ? "true" : undefined}
-              >
-                <span class="piece-in">
-                  {p.kind === "tile" && (
-                    <span
-                      class="tile"
-                      data-tile={p.tile!.icon}
-                      data-rx={p.tile!.rx}
-                      data-ry={p.tile!.ry}
-                      style={`--rx:${p.tile!.rx}deg;--ry:${p.tile!.ry}deg`}
-                    >
-                      <span class="tile-body">
-                        {Array.from({ length: SLABS }, (_, k) => (
-                          <span class="slab" style={`--k:${k + 1}`} />
-                        ))}
-                        <span class="face" />
-                        <span class="glyph">
-                          <Icon name={p.tile!.icon} size={24} />
-                        </span>
-                      </span>
-                    </span>
-                  )}
-                  {p.kind === "cut" && (
-                    <img
-                      class="cut"
-                      src={p.img!.src}
-                      srcset={p.img!.srcset}
-                      sizes={p.img!.srcset && sizes(p.d[2], p.m[2])}
-                      alt={p.img!.alt}
-                      width={p.img!.w}
-                      height={p.img!.h}
-                      decoding="async"
-                      draggable="false"
-                    />
-                  )}
-                </span>
-              </figure>
-            ))
-          }
         </div>
       </div>
     </section>
@@ -258,17 +150,17 @@ const style = (p: Piece) =>
 <style>
   /* ------------------------------------------------------------ hero */
 
+  /* One screen of paper. The lockup sits in the middle of it: the name on the left, Munich, the
+     nav and the intro in the column beside it, the intro on the name's baseline. */
   .hero {
     --name: min(18.4vw, 30svh, 23.5rem);
     display: grid;
-    grid-template-rows: auto minmax(0, 1fr);
+    align-content: center;
     height: 100svh;
     min-height: 36rem;
-    padding-top: clamp(1.25rem, 3vw, 2rem);
+    padding-block: clamp(1.25rem, 3vw, 2.5rem);
     overflow: clip;
   }
-  /* The name on the left; the nav and the intro stand in the column beside it, the intro on the
-     name's baseline. */
   .hero-top {
     position: relative;
     z-index: 5;
@@ -345,64 +237,11 @@ const style = (p: Piece) =>
     padding-inline: 1.2rem;
   }
 
-  /* The body is a size container: the collage takes the largest 1000x600 box that fits and
-     stands on the bottom edge, so the figure is cut by the end of the screen. */
-  .hero-body {
-    position: relative;
-    width: 100%;
-    max-width: 1680px;
-    margin-inline: auto;
-    container-type: size;
-  }
-  .collage {
-    --cw: min(100cqw - 2 * var(--pad), 166.7cqh, 1500px);
-    position: absolute;
-    bottom: 0;
-    left: 50%;
-    width: var(--cw);
-    aspect-ratio: 1000 / 600;
-    translate: -50% 0;
-  }
-  .piece {
-    position: absolute;
-    top: var(--y);
-    left: var(--x);
-    z-index: var(--z);
-    width: var(--w);
-    margin: 0;
-  }
-  .piece-in {
-    display: block;
-    rotate: var(--r);
-  }
-  /* Every photograph throws a soft shadow on what lies behind it, from a light above and a little
-     to the left, so the collage reads as objects in one space rather than stickers. On a flat
-     picture the shadow sits on the still image, under the moving .piece-in, so it is painted with
-     it once rather than filtered again on every frame of the entrance. Tiles carry their own (the
-     back slab). */
-  .cut {
-    display: block;
-    width: 100%;
-    height: auto;
-    aspect-ratio: var(--ar);
-    filter: drop-shadow(0 18px 22px rgba(0, 0, 0, 0.16)) drop-shadow(0 3px 5px rgba(0, 0, 0, 0.12));
-    user-select: none;
-  }
-  /* A picture turned in depth (--tilt) keeps its shadow on the
-     flat parent: a filter on the turned picture itself would flatten it at a lower resolution. */
-  .is-tilted .cut {
-    filter: none;
-    transform: perspective(1600px) rotateY(var(--tilt));
-  }
-  .is-tilted .piece-in {
-    filter: drop-shadow(0 18px 22px rgba(0, 0, 0, 0.16)) drop-shadow(0 3px 5px rgba(0, 0, 0, 0.12));
-  }
-
   /* ------------------------------------------------------------ tiles */
 
   /* A tile is a block of frosted glass: eight slabs behind the face build its thickness, the
-     glyph stands a little in front of it. --depth is the thickness, --rx/--ry the tilt; the
-     hero shows them thin, the about section thick and turned. */
+     glyph stands a little in front of it. --depth is the thickness, --rx/--ry the tilt. The
+     about cluster shows them thick and turned. */
   .tile {
     --depth: 14px;
     --rz: 0deg;
@@ -547,7 +386,7 @@ const style = (p: Piece) =>
     z-index: var(--zi);
     width: var(--w);
   }
-  /* The still tiles take their slot's tilt (the scene sets its own on the flying ones). */
+  /* The still tiles take their slot's tilt. */
   .slot .tile {
     --depth: 34px;
     --rx: inherit;
@@ -581,10 +420,9 @@ const style = (p: Piece) =>
   /* ------------------------------------------------------------ the scene */
 
   /* html.scene runs the pinned version (an inline script above sets it before the first paint,
-     intro.ts confirms it): the two sections share one stage, the about tiles become the targets
-     the hero tiles fly to. */
+     intro.ts confirms it): the two sections share one stage. */
   :global(.scene) .intro {
-    height: 185svh;
+    height: 150svh;
   }
   :global(.scene) .stage {
     position: sticky;
@@ -593,8 +431,7 @@ const style = (p: Piece) =>
     overflow: clip;
     background: var(--paper);
   }
-  /* The about section lies over the hero, without a layer of its own: its photographs sit under
-     the flying tiles, the text over them. */
+  /* The about section lies over the hero, without a layer of its own. */
   :global(.scene) .hero {
     background: none;
   }
@@ -612,21 +449,16 @@ const style = (p: Piece) =>
   :global(.scene) .about.is-here {
     pointer-events: auto;
   }
-  /* The about text and the photographs are moved by the scroll (intro.ts sets their
+  /* The about text, the photographs and the tiles are moved by the scroll (intro.ts sets their
      opacity and place from the scene's progress, so scrolling back plays them backwards). Hidden
      here until it runs; the text stays in the accessibility tree and find-in-page, and focusing
      into it scrolls the scene on to it. */
   :global(.scene) .about-copy,
-  :global(.scene) .panel {
+  :global(.scene) .panel,
+  :global(.scene) .slot {
     opacity: 0;
     will-change: transform, opacity;
   }
-  /* In the scene the flying tiles stand in for these: they keep their boxes (intro.ts measures
-     them) but nothing inside them is rendered. */
-  :global(.scene) .slot .tile {
-    content-visibility: hidden;
-  }
-  :global(.scene) .piece,
   :global(.scene) .hero-top {
     will-change: transform, opacity;
   }
@@ -663,51 +495,12 @@ const style = (p: Piece) =>
     :global(.js) .intro-text > :nth-child(3) {
       animation-delay: 560ms;
     }
-    /* The collage comes up from below the screen: the laptop first, then the tiles out of it. */
-    :global(.js) .piece-in {
-      animation:
-        piece-up 1500ms cubic-bezier(0.16, 1, 0.3, 1) backwards,
-        float 1.6s ease-in-out 2 alternate both;
-      animation-delay: calc(330ms + var(--i) * 80ms), calc(700ms + var(--i) * 50ms);
-    }
     /* Arriving through a view transition, the name and nav are carried over: no intro. */
     :global(.vt) .name .line > span,
     :global(.vt) .aside-top {
       opacity: 1;
       transform: none;
       animation: none;
-    }
-  }
-  @keyframes piece-up {
-    from {
-      opacity: 0;
-      translate: 0 70vh;
-      rotate: calc(var(--r) + 14deg);
-      scale: 0.9;
-    }
-    35% {
-      opacity: 1;
-    }
-  }
-
-  /* As it lands the collage settles: each piece sways a few pixels, twice, out of step with the
-     others, and comes to rest within five seconds. It moves the same element as the entrance
-     (with JS, both run there, above), on transform, which the entrance leaves free. */
-  @media (prefers-reduced-motion: no-preference) {
-    .piece-in {
-      animation: float 1.6s ease-in-out 2 alternate both;
-      animation-delay: calc(700ms + var(--i) * 50ms);
-    }
-    :global(.motion-paused) .piece-in {
-      animation-play-state: paused;
-    }
-  }
-  @keyframes float {
-    from {
-      transform: none;
-    }
-    to {
-      transform: translateY(5px);
     }
   }
 
@@ -722,15 +515,16 @@ const style = (p: Piece) =>
     }
   }
 
-  /* Phones and narrow tablets: Munich and the nav, the name across the width, the collage, then
-     the intro and the buttons. The hero's parts become one column of its own grid. */
+  /* Phones and narrow tablets: Munich and the nav, the name across the width, then the
+     intro a short way under it. The open paper sits below, not between them. */
   @media (max-width: 860px), (max-aspect-ratio: 4/5) {
     .hero {
-      grid-template-rows: auto auto minmax(min(100vw - 2 * var(--pad), 32rem), 1fr) auto;
-      grid-template-areas: "nav" "name" "collage" "text";
+      grid-template-rows: auto auto auto minmax(2.5rem, 1fr);
+      grid-template-areas: "nav" "name" "text" ".";
+      align-content: start;
       height: auto;
       min-height: 100svh;
-      padding-bottom: 1.25rem;
+      padding-bottom: clamp(1.5rem, 4vh, 2.5rem);
     }
     .hero-top,
     .aside,
@@ -747,32 +541,12 @@ const style = (p: Piece) =>
       margin: 1.25rem 0 0 calc(var(--pad) - 0.045em);
       font-size: calc((100vw - 2 * var(--pad)) / 3.55);
     }
-    /* The collage fills the band between the name and the intro: the body stays a size
-       container, and the square collage stands on its bottom edge, as tall as the band allows. */
-    .hero-body {
-      grid-area: collage;
-      min-height: 0;
-    }
-    .collage {
-      --cw: min(100cqh, 100vw - 2 * var(--pad), 56rem);
-      aspect-ratio: 1;
-      overflow: visible clip;
-    }
-    .piece {
-      top: var(--my);
-      left: var(--mx);
-      width: var(--mw);
-    }
-    .piece-in {
-      rotate: var(--mr);
-    }
     .intro-text {
       position: relative;
       z-index: 5;
       grid-area: text;
-      max-width: none;
-      padding: 1.25rem var(--pad) 0;
-      background: var(--paper);
+      max-width: 28rem;
+      padding: clamp(1.75rem, 5vh, 3rem) var(--pad) 0;
     }
     .intro-text .sub {
       display: block;
@@ -816,20 +590,7 @@ const style = (p: Piece) =>
       left: 64%;
     }
   }
-  /* Phones: the band is at least as tall as the screen is wide, and the collage fills its width. */
   @media (max-width: 599px) {
-    .hero {
-      grid-template-rows: auto auto minmax(100vw, 1fr) auto;
-    }
-    .collage {
-      --cw: 100vw;
-      align-self: center;
-    }
-    /* On the tallest phones the band outgrows the collage: the tiles take up the difference, so
-       they stay close under the name. */
-    .is-tile {
-      top: calc(var(--my) - min(100cqh - var(--cw), 8%));
-    }
     .actions .button:first-child {
       flex: 1;
     }
