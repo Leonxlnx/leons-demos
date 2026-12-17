@@ -3364,5 +3364,472 @@
   "tools": [
    "Claude"
   ]
+ },
+ {
+  "id": "2133244776971698626",
+  "category": "Animations/Videos",
+  "title": "Cinetic v3 launch film, motion design skill for Codex and Claude Code",
+  "created_at": "2026-12-16T16:56:03.000Z",
+  "likes": 5196,
+  "reposts": 218,
+  "views": 457628,
+  "post_url": "https://x.com/LexnLin/status/2133244776971698626",
+  "text": "Meet Cinetic v3, a motion design skill for Codex and Claude Code. https://t.co/xzXgRRuaPF",
+  "links": [
+   "https://github.com/Leonxlnx/cinetic"
+  ],
+  "related_posts": [
+   "https://x.com/i/status/2133244779928703325",
+   "https://x.com/i/status/2133244781677686892"
+  ],
+  "media": [
+   {
+    "type": "video",
+    "image": "https://pbs.twimg.com/amplify_video_thumb/2133242544754434049/img/BakorF8s0NUmbweg.jpg",
+    "video": "https://video.twimg.com/amplify_video/2133242544754434049/vid/avc1/1920x1080/3OIclvsWUGTIflfC.mp4"
+   }
+  ],
+  "tools": [],
+  "poster": "/demos/posters/2133244776971698626.webp",
+  "posterTime": 15
+ },
+ {
+  "id": "2131464827134759407",
+  "category": "Animations/Videos",
+  "title": "Seaside thermal baths and glass pavilion film by GPT 6.3 Astra",
+  "created_at": "2026-12-11T19:03:10.000Z",
+  "likes": 3357,
+  "reposts": 155,
+  "views": 332289,
+  "post_url": "https://x.com/LexnLin/status/2131464827134759407",
+  "text": "what the FUCK, GPT 6.3 Astra made this \n\nhttps://t.co/Wact6oGptB https://t.co/PfVP7L7by1",
+  "links": [],
+  "related_posts": [],
+  "media": [
+   {
+    "type": "video",
+    "image": "https://pbs.twimg.com/amplify_video_thumb/2131464699619250176/img/kVNrzhUTZp84EH5i.jpg",
+    "video": "https://video.twimg.com/amplify_video/2131464699619250176/vid/avc1/1920x1080/0u6Q3yeJCgDPxpnh.mp4"
+   }
+  ],
+  "tools": [
+   "Codex"
+  ]
+ },
+ {
+  "id": "2131793126889271687",
+  "category": "Animations/Videos",
+  "title": "Watershed: aerial film of procedural landscapes by GPT-Astra 6.3, Python/GLSL",
+  "created_at": "2026-12-12T16:47:42.000Z",
+  "likes": 3349,
+  "reposts": 164,
+  "views": 258598,
+  "post_url": "https://x.com/LexnLin/status/2131793126889271687",
+  "text": "GPT-Astra 6.3 is INSANE at 3D, just look at the details https://t.co/kixUl8ztrx",
+  "links": [
+   "https://github.com/Leonxlnx/watershed"
+  ],
+  "related_posts": [
+   "https://x.com/i/status/2131793129636553078"
+  ],
+  "media": [
+   {
+    "type": "video",
+    "image": "https://pbs.twimg.com/amplify_video_thumb/2131786152868786176/img/H1zzyY2N2zHB-9xV.jpg",
+    "video": "https://video.twimg.com/amplify_video/2131786152868786176/vid/avc1/3840x2160/nrpOq_9fjwGWBk8V.mp4"
+   }
+  ],
+  "tools": [
+   "Codex"
+  ]
+ },
+ {
+  "id": "2131512792993943833",
+  "category": "Animations/Videos",
+  "title": "Persistent mode in Codex, motion video by GPT-Astra 6.3",
+  "created_at": "2026-12-11T22:13:46.000Z",
+  "likes": 1544,
+  "reposts": 46,
+  "views": 70066,
+  "post_url": "https://x.com/LexnLin/status/2131512792993943833",
+  "text": "WOW, GPT-Astra-6.3 made a video for persistant mode in Codex\n\ntook less than an hour (including rendering) https://t.co/RTz13IWtqH",
+  "links": [],
+  "related_posts": [],
+  "media": [
+   {
+    "type": "video",
+    "image": "https://pbs.twimg.com/amplify_video_thumb/2131511826928095233/img/xgm0iAnfe4QFRnnT.jpg",
+    "video": "https://video.twimg.com/amplify_video/2131511826928095233/vid/avc1/3840x2160/6zH603lQbG4-jXjs.mp4"
+   }
+  ],
+  "tools": [
+   "Codex"
+  ]
+ },
+ {
+  "id": "2132279413462974506",
+  "category": "Games",
+  "title": "Strada: browser driving game from an alpine lake to the Italian coast by GPT-Astra 6.3 Persistent",
+  "created_at": "2026-12-14T01:00:02.000Z",
+  "likes": 935,
+  "reposts": 65,
+  "views": 64751,
+  "post_url": "https://x.com/LexnLin/status/2132279413462974506",
+  "text": "48 hours of GPT-Astra 6.3 Persistent\n\nthis is probably the best driving game I've ever seen running in a browser\n\nhttps://t.co/RfcjSICefw https://t.co/Cb740qGXn2",
+  "links": [
+   "https://strada-passo-sera.lexn8.chatgpt.site/",
+   "https://github.com/Leonxlnx/Strada"
+  ],
+  "related_posts": [
+   "https://x.com/i/status/2132279413869842574",
+   "https://x.com/i/status/2133343730459439116"
+  ],
+  "media": [
+   {
+    "type": "video",
+    "image": "https://pbs.twimg.com/amplify_video_thumb/2132242737642532864/img/OejPgoKIwyfmk3bb.jpg",
+    "video": "https://video.twimg.com/amplify_video/2132242737642532864/vid/avc1/1920x1080/_3V2ktasyQuIj5x-.mp4"
+   }
+  ],
+  "tools": [
+   "Codex"
+  ],
+  "poster": "/demos/posters/2132279413462974506.webp",
+  "posterTime": 2
+ },
+ {
+  "id": "2131699257438540273",
+  "category": "Animations/Videos",
+  "title": "Lacuna: a skiff under a Roman vault, film by GPT Astra 6.3",
+  "created_at": "2026-12-12T10:34:42.000Z",
+  "likes": 880,
+  "reposts": 17,
+  "views": 157848,
+  "post_url": "https://x.com/LexnLin/status/2131699257438540273",
+  "text": "GPT Astra 6.3 is SOOO good\n\nthis took less than 45min INCLUDING rendering time https://t.co/bLkBs27R5y",
+  "links": [
+   "https://github.com/Leonxlnx/lacuna-cistern"
+  ],
+  "related_posts": [
+   "https://x.com/i/status/2131699265063854164",
+   "https://x.com/i/status/2131699267169386724"
+  ],
+  "media": [
+   {
+    "type": "video",
+    "image": "https://pbs.twimg.com/amplify_video_thumb/2131699235758157824/img/kVS3DhnzZ4gRhDiH.jpg",
+    "video": "https://video.twimg.com/amplify_video/2131699235758157824/vid/avc1/1280x560/j3G4YZPnAys0_Ozn.mp4"
+   }
+  ],
+  "tools": [
+   "Codex"
+  ],
+  "poster": "/demos/posters/2131699257438540273.webp",
+  "posterTime": 10
+ },
+ {
+  "id": "2132850601822175451",
+  "category": "Animations/Videos",
+  "title": "The Guest List: Grok Bot Demo Day motion video by GPT-Astra 6.3",
+  "created_at": "2026-12-15T14:49:44.000Z",
+  "likes": 727,
+  "reposts": 15,
+  "views": 30652,
+  "post_url": "https://x.com/LexnLin/status/2132850601822175451",
+  "text": "Still can't believe how good GPT-Astra 6.3 is https://t.co/nc5Qak3OP0",
+  "links": [],
+  "related_posts": [],
+  "media": [
+   {
+    "type": "video",
+    "image": "https://pbs.twimg.com/amplify_video_thumb/2132850355629109248/img/ba0vK0cL1NaQJ9xh.jpg",
+    "video": "https://video.twimg.com/amplify_video/2132850355629109248/vid/avc1/1920x1080/yY6lQrnvCBqZG1dr.mp4"
+   }
+  ],
+  "tools": [
+   "Codex"
+  ]
+ },
+ {
+  "id": "2132216388466999718",
+  "category": "Animations/Videos",
+  "title": "Can a Website Bloom? v0 lotus motion video by GPT-Astra 6.3",
+  "created_at": "2026-12-13T20:49:36.000Z",
+  "likes": 565,
+  "reposts": 13,
+  "views": 18786,
+  "post_url": "https://x.com/LexnLin/status/2132216388466999718",
+  "text": "brother what the heck did they feed GPT-Astra 6.3 https://t.co/rEOJgyU69I",
+  "links": [],
+  "related_posts": [],
+  "media": [
+   {
+    "type": "video",
+    "image": "https://pbs.twimg.com/amplify_video_thumb/2132216112125255680/img/aaHZbBtEc8CLeKQA.jpg",
+    "video": "https://video.twimg.com/amplify_video/2132216112125255680/vid/avc1/1920x1080/GLJ8M8GcufMT25bg.mp4"
+   }
+  ],
+  "tools": [
+   "Codex"
+  ]
+ },
+ {
+  "id": "2132094709267128504",
+  "category": "Animations/Videos",
+  "title": "Sunday Fetch: Wefto motion video by GPT Astra 6.3",
+  "created_at": "2026-12-13T12:46:05.000Z",
+  "likes": 564,
+  "reposts": 13,
+  "views": 38336,
+  "post_url": "https://x.com/LexnLin/status/2132094709267128504",
+  "text": "GPT Astra 6.3 is SOOO good at creating motion videos\n\nNever thought a GPT model would have this much taste https://t.co/nJCthudAqI",
+  "links": [
+   "https://github.com/Leonxlnx/cinetic-films"
+  ],
+  "related_posts": [
+   "https://x.com/i/status/2132094712098255073"
+  ],
+  "media": [
+   {
+    "type": "video",
+    "image": "https://pbs.twimg.com/amplify_video_thumb/2132093328254541825/img/l0P0qfSO_WR1k_HH.jpg",
+    "video": "https://video.twimg.com/amplify_video/2132093328254541825/vid/avc1/1920x1080/G1_W4X99y2XSkrmv.mp4"
+   }
+  ],
+  "tools": [
+   "Codex"
+  ]
+ },
+ {
+  "id": "2132597714261098644",
+  "category": "Animations/Videos",
+  "title": "Before Noon: Slack huddles motion video by GPT-Astra 6.3",
+  "created_at": "2026-12-14T22:04:51.000Z",
+  "likes": 430,
+  "reposts": 8,
+  "views": 19951,
+  "post_url": "https://x.com/LexnLin/status/2132597714261098644",
+  "text": "okay holy shit, this is the best motion video GPT-Astra 6.3 has made https://t.co/kQ8mBemUTk",
+  "links": [],
+  "related_posts": [],
+  "media": [
+   {
+    "type": "video",
+    "image": "https://pbs.twimg.com/amplify_video_thumb/2132597437449613312/img/-518Hc6foJi3FhvS.jpg",
+    "video": "https://video.twimg.com/amplify_video/2132597437449613312/vid/avc1/1920x1080/RBZp3ZbJJul4MEFc.mp4"
+   }
+  ],
+  "tools": [
+   "Codex"
+  ],
+  "poster": "/demos/posters/2132597714261098644.webp",
+  "posterTime": 18
+ },
+ {
+  "id": "2132177357368627676",
+  "category": "Animations/Videos",
+  "title": "Colosseum flight in Blender by GPT-Astra 6.3, no pre-made 3D assets",
+  "created_at": "2026-12-13T18:14:30.000Z",
+  "likes": 307,
+  "reposts": 9,
+  "views": 11030,
+  "post_url": "https://x.com/LexnLin/status/2132177357368627676",
+  "text": "GPT-Astra 6.3 rebuilt the colosseum in blender https://t.co/8boS1ozvab",
+  "links": [
+   "https://github.com/Leonxlnx/roma"
+  ],
+  "related_posts": [
+   "https://x.com/i/status/2132177359277039790"
+  ],
+  "media": [
+   {
+    "type": "video",
+    "image": "https://pbs.twimg.com/amplify_video_thumb/2132176913397391360/img/EZYbCAXdA-DsMs3G.jpg",
+    "video": "https://video.twimg.com/amplify_video/2132176913397391360/vid/avc1/1920x1080/0kCmt37iThPuteJG.mp4"
+   }
+  ],
+  "tools": [
+   "Codex"
+  ]
+ },
+ {
+  "id": "2131868897544642664",
+  "category": "Animations/Videos",
+  "title": "Apple Writing Tools motion video by GPT-Astra 6.3, made in under an hour",
+  "created_at": "2026-12-12T21:48:48.000Z",
+  "likes": 162,
+  "reposts": 4,
+  "views": 12893,
+  "post_url": "https://x.com/LexnLin/status/2131868897544642664",
+  "text": "did y'all realize that you can just cook up GOOD motion videos in less than an HOUR with GPT-Astra 6.3?! https://t.co/jesW8rO2nO",
+  "links": [
+   "https://github.com/Leonxlnx/cinetic-films"
+  ],
+  "related_posts": [
+   "https://x.com/i/status/2131868900258369909"
+  ],
+  "media": [
+   {
+    "type": "video",
+    "image": "https://pbs.twimg.com/amplify_video_thumb/2131852415091548160/img/IPYOvQjNorJxpFsD.jpg",
+    "video": "https://video.twimg.com/amplify_video/2131852415091548160/vid/avc1/1920x1080/7Ad0abLbRYkzqjB1.mp4"
+   }
+  ],
+  "tools": [
+   "Codex"
+  ]
+ },
+ {
+  "id": "2129656420106997770",
+  "category": "Animations/Videos",
+  "title": "Coastal observatory built with Astra 6.2 in three.js",
+  "created_at": "2026-12-06T19:17:12.000Z",
+  "likes": 146,
+  "reposts": 4,
+  "views": 5778,
+  "post_url": "https://x.com/LexnLin/status/2129656420106997770",
+  "text": "A coastal observatory built with Astra 6.2 in threejs https://t.co/dfrtqQVlrs",
+  "links": [],
+  "related_posts": [],
+  "media": [
+   {
+    "type": "video",
+    "image": "https://pbs.twimg.com/amplify_video_thumb/2129656024495702016/img/YJ6S62Kn4rXpaaEh.jpg",
+    "video": "https://video.twimg.com/amplify_video/2129656024495702016/vid/avc1/1920x1080/X2oa3YOx63CH3HBV.mp4"
+   }
+  ],
+  "tools": [
+   "Codex"
+  ]
+ },
+ {
+  "id": "2132198365974626710",
+  "category": "Animations/Videos",
+  "title": "Ad concept for Google Photos by GPT-Astra 6.3, made in 2h",
+  "created_at": "2026-12-13T19:37:59.000Z",
+  "likes": 118,
+  "reposts": 2,
+  "views": 4552,
+  "post_url": "https://x.com/LexnLin/status/2132198365974626710",
+  "text": "ad concept for Google Photos by GPT-Astra 6.3, made in 2h https://t.co/55f4QvWBvA",
+  "links": [],
+  "related_posts": [],
+  "media": [
+   {
+    "type": "video",
+    "image": "https://pbs.twimg.com/amplify_video_thumb/2132198190522798080/img/UcerWRpQCGUY5_F6.jpg",
+    "video": "https://video.twimg.com/amplify_video/2132198190522798080/vid/avc1/1920x1080/yGfSxgtdN3aCAVKA.mp4"
+   }
+  ],
+  "tools": [
+   "Codex"
+  ]
+ },
+ {
+  "id": "2131874143222042981",
+  "category": "Animations/Videos",
+  "title": "Motion video by GPT-Astra 6.3 with liquid type and a Shazam reveal",
+  "created_at": "2026-12-12T22:09:38.000Z",
+  "likes": 85,
+  "reposts": 2,
+  "views": 5108,
+  "post_url": "https://x.com/LexnLin/status/2131874143222042981",
+  "text": "i mean, this is crazy. i'm blown away. https://t.co/A1dkBoBjIL https://t.co/hPNUPrCkNc",
+  "links": [],
+  "related_posts": [],
+  "media": [
+   {
+    "type": "video",
+    "image": "https://pbs.twimg.com/amplify_video_thumb/2131869231939522561/img/xN5rpu-tcHwcYq4x.jpg",
+    "video": "https://video.twimg.com/amplify_video/2131869231939522561/vid/avc1/1920x1080/IBkZPJ1TNXExvvqL.mp4"
+   }
+  ],
+  "tools": [
+   "Codex"
+  ]
+ },
+ {
+  "id": "2129415784191742059",
+  "category": "Other",
+  "title": "Stills made with GPT Astra 6.2 in code",
+  "created_at": "2026-12-06T03:21:00.000Z",
+  "likes": 80,
+  "reposts": 0,
+  "views": 3851,
+  "post_url": "https://x.com/LexnLin/status/2129415784191742059",
+  "text": "made with gpt astra 6.2 in code https://t.co/vfcQPpf5dy",
+  "links": [],
+  "related_posts": [],
+  "media": [
+   {
+    "type": "photo",
+    "image": "https://pbs.twimg.com/media/HY0LSZcXYAATCXZ.jpg"
+   },
+   {
+    "type": "photo",
+    "image": "https://pbs.twimg.com/media/HY0LSZbWcAAo67_.jpg"
+   },
+   {
+    "type": "photo",
+    "image": "https://pbs.twimg.com/media/HY0LSZmXYAALmOl.jpg"
+   },
+   {
+    "type": "photo",
+    "image": "https://pbs.twimg.com/media/HY0LSZsW8AAkhWy.jpg"
+   }
+  ],
+  "tools": [
+   "Codex"
+  ]
+ },
+ {
+  "id": "2129321422623564279",
+  "category": "Animations/Videos",
+  "title": "Canyon film built entirely in code by Step 5, no premade 3D assets",
+  "created_at": "2026-12-05T21:06:02.000Z",
+  "likes": 59,
+  "reposts": 1,
+  "views": 4556,
+  "post_url": "https://x.com/LexnLin/status/2129321422623564279",
+  "text": "Step 5 built this canyon film entirely in code\n\nno premade 3D assets were used https://t.co/PHrF6DIxSB",
+  "links": [
+   "https://github.com/Leonxlnx/cook"
+  ],
+  "related_posts": [
+   "https://x.com/i/status/2129321425873912021"
+  ],
+  "media": [
+   {
+    "type": "video",
+    "image": "https://pbs.twimg.com/amplify_video_thumb/2129319781325000704/img/caiUak5BTVKgYQhr.jpg",
+    "video": "https://video.twimg.com/amplify_video/2129319781325000704/vid/avc1/1920x1080/BcaWxxIQHxP1NHTL.mp4"
+   }
+  ],
+  "tools": []
+ },
+ {
+  "id": "2133260881010073680",
+  "category": "Games",
+  "title": "Gumball machine with explorable 3D worlds in three.js by Opus 5.5 and Tripo 3D",
+  "created_at": "2026-12-16T18:00:02.000Z",
+  "likes": 35,
+  "reposts": 0,
+  "views": 3056,
+  "post_url": "https://x.com/LexnLin/status/2133260881010073680",
+  "text": "I built a gumball machine with Opus 5.5 and Tripo 3D. \nEvery single capsule contains an explorable 3D world \n\nAll the 3D models were generated using Tripo\nBuilt with Three.js.\n\nTry Tripo: https://t.co/mupVbVvlhL https://t.co/TOmK6oBZA4",
+  "links": [
+   "https://github.com/Leonxlnx/capsule-worlds"
+  ],
+  "related_posts": [],
+  "media": [
+   {
+    "type": "video",
+    "image": "https://pbs.twimg.com/amplify_video_thumb/2133240799441641473/img/wuYWsjTjQpz84JuI.jpg",
+    "video": "https://video.twimg.com/amplify_video/2133240799441641473/vid/avc1/3840x2160/Gy9I7I0gCkCbKUvF.mp4"
+   }
+  ],
+  "tools": [
+   "Claude"
+  ]
  }
 ]
