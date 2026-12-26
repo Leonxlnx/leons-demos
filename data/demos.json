@@ -85,32 +85,6 @@
   "posterTime": 31.2
  },
  {
-  "id": "2103282610948464811",
-  "category": "Games",
-  "title": "Zelda: Ocarina of Time area recreated from scratch, no engine (GPT 6 Astra, 500+ agent hours)",
-  "created_at": "2026-09-25T00:37:06.000Z",
-  "likes": 2003,
-  "reposts": 131,
-  "views": 687911,
-  "post_url": "https://x.com/LexnLin/status/2103282610948464811",
-  "text": "This is a demo of how far AI has come in game development.\n\nAfter 500+ hours of agent runtime, we built this recreation of Zelda: Ocarina of Time completely from scratch.\n\nEverything you're seeing in this video was made from scratch. No game engine used.\n\nBuilt with GPT 6 Astra, Fable 5.1 and Opus 5.5.",
-  "links": [],
-  "related_posts": [
-   "https://x.com/i/status/2103539721649692713"
-  ],
-  "media": [
-   {
-    "type": "video",
-    "image": "https://pbs.twimg.com/amplify_video_thumb/2103281701275291649/img/G8a-0J1UHMuZug_p.jpg",
-    "video": "https://video.twimg.com/amplify_video/2103281701275291649/vid/avc1/1152x1280/ovnFj3ZcUhgIw2cd.mp4"
-   }
-  ],
-  "tools": [
-   "Codex"
-  ],
-  "crop": "top"
- },
- {
   "id": "2106101651010449796",
   "category": "Animations/Videos",
   "title": "Claude Opus 5.5 made its own ad (sound on)",
@@ -907,33 +881,6 @@
   ]
  },
  {
-  "id": "2110013871532490973",
-  "category": "Animations/Videos",
-  "title": "Motion video about an AI product, every frame code (Opus 5.5, 3B tokens)",
-  "created_at": "2026-10-13T14:24:43.000Z",
-  "likes": 335,
-  "reposts": 2,
-  "views": 13313,
-  "post_url": "https://x.com/LexnLin/status/2110013871532490973",
-  "text": "This took 3B tokens to make\n\nOpus 5.5 is REALLY REALLY good for motion video designs, this one's about an AI product. \n\nsound on btw! ;) https://t.co/X0TiYFbJTd",
-  "links": [],
-  "related_posts": [
-   "https://x.com/i/status/2110013877039559071"
-  ],
-  "media": [
-   {
-    "type": "video",
-    "image": "https://pbs.twimg.com/amplify_video_thumb/2110009219084689408/img/swIViM6ktpaHoH6m.jpg",
-    "video": "https://video.twimg.com/amplify_video/2110009219084689408/vid/avc1/1920x1080/wYL772CgErh_tCe_.mp4"
-   }
-  ],
-  "tools": [
-   "Claude"
-  ],
-  "poster": "/demos/posters/2110013871532490973.webp",
-  "posterTime": 12
- },
- {
   "id": "2086540718235910272",
   "category": "Web/Interactive",
   "title": "Sakura Realm: three.js sakura tree with weather + day/night cycle (Opus 5)",
@@ -1083,31 +1030,6 @@
   ]
  },
  {
-  "id": "2081345526272803093",
-  "category": "Other",
-  "title": "Liquid glass added to his Android app by Opus 5",
-  "created_at": "2026-07-26T11:46:57.000Z",
-  "likes": 262,
-  "reposts": 2,
-  "views": 47504,
-  "post_url": "https://x.com/LexnLin/status/2081345526272803093",
-  "text": "I told Opus 5 to add liquid glass to my android mobile app. \n\nThis shit looks soo clean https://t.co/uCWX6k1bz9",
-  "links": [],
-  "related_posts": [
-   "https://x.com/i/status/2082206250150813704"
-  ],
-  "media": [
-   {
-    "type": "video",
-    "image": "https://pbs.twimg.com/amplify_video_thumb/2081345428306489344/img/-8jKKowXwO5o4usH.jpg",
-    "video": "https://video.twimg.com/amplify_video/2081345428306489344/vid/avc1/1220x2712/rnGdWn8GZufiuaNY.mp4"
-   }
-  ],
-  "tools": [
-   "Claude"
-  ]
- },
- {
   "id": "2096218171690901966",
   "category": "Web/Interactive",
   "title": "\"Forma\", a working Figma-like editor built by GPT 6 Astra in 5h",
@@ -1243,68 +1165,6 @@
     "type": "video",
     "image": "https://pbs.twimg.com/amplify_video_thumb/2107499947385884672/img/_c2AHqQiYivJf5Z7.jpg",
     "video": "https://video.twimg.com/amplify_video/2107499947385884672/vid/avc1/1920x1080/TP-gWYKCJQnRmy-v.mp4"
-   }
-  ],
-  "tools": [
-   "Claude"
-  ]
- },
- {
-  "id": "2115485798216687944",
-  "category": "Web/Interactive",
-  "title": "TasteSkill v2.5 short-prompt websites (Sonnet 5.5 / Opus 5.5)",
-  "created_at": "2026-10-28T16:48:12.000Z",
-  "likes": 197,
-  "reposts": 6,
-  "views": 12940,
-  "post_url": "https://x.com/LexnLin/status/2115485798216687944",
-  "text": "These are all done either with Sonnet 5.5 or Opus 5.5 using TasteSkill v2.5 (early version)\n\nvery very short prompts to test the \"creativity\" https://t.co/KKXlsx84zj",
-  "links": [],
-  "related_posts": [
-   "https://x.com/i/status/2115581850907480546"
-  ],
-  "media": [
-   {
-    "type": "video",
-    "image": "https://pbs.twimg.com/amplify_video_thumb/2115485592771276800/img/PZ0-xVTo3ethsL-P.jpg",
-    "video": "https://video.twimg.com/amplify_video/2115485592771276800/vid/avc1/1680x980/IQgTuNrX9AmTeToi.mp4"
-   },
-   {
-    "type": "video",
-    "image": "https://pbs.twimg.com/amplify_video_thumb/2115485592704147456/img/eVqlGIvO8IySTW8j.jpg",
-    "video": "https://video.twimg.com/amplify_video/2115485592704147456/vid/avc1/1692x986/igpibqGf6tBljLco.mp4"
-   },
-   {
-    "type": "video",
-    "image": "https://pbs.twimg.com/amplify_video_thumb/2115485592775446528/img/6xjHF7Wh1BO-F1JC.jpg",
-    "video": "https://video.twimg.com/amplify_video/2115485592775446528/vid/avc1/1680x974/7fbXcqY1eFY_Z9lG.mp4"
-   },
-   {
-    "type": "video",
-    "image": "https://pbs.twimg.com/amplify_video_thumb/2115485592741965824/img/xpI-cRRry03f1xvI.jpg",
-    "video": "https://video.twimg.com/amplify_video/2115485592741965824/vid/avc1/1686x974/Fmug_9C-a4bExwN6.mp4"
-   }
-  ],
-  "tools": [
-   "Claude"
-  ]
- },
- {
-  "id": "2106791975320273260",
-  "category": "Other",
-  "title": "Claude Code mod for pacing Claude usage (image)",
-  "created_at": "2026-10-04T17:02:03.000Z",
-  "likes": 189,
-  "reposts": 1,
-  "views": 7718,
-  "post_url": "https://x.com/LexnLin/status/2106791975320273260",
-  "text": "I built the perfect mod for pacing your Claude usage https://t.co/82n7QhzBba https://t.co/rOwfABfWxP",
-  "links": [],
-  "related_posts": [],
-  "media": [
-   {
-    "type": "photo",
-    "image": "https://pbs.twimg.com/media/HTzSE31WIAAQqHt.png"
    }
   ],
   "tools": [
@@ -1491,29 +1351,6 @@
   ],
   "poster": "/demos/posters/2096799556478357923.webp",
   "posterTime": 21
- },
- {
-  "id": "2115534575426297955",
-  "category": "Animations/Videos",
-  "title": "Early look at the new Cinetic version (skill + short prompt)",
-  "created_at": "2026-10-28T20:02:02.000Z",
-  "likes": 120,
-  "reposts": 4,
-  "views": 4980,
-  "post_url": "https://x.com/LexnLin/status/2115534575426297955",
-  "text": "an early look at the new cinetic version\n\nno references were used. only the skill plus a simple prompt https://t.co/IjWbPIrbV0",
-  "links": [],
-  "related_posts": [],
-  "media": [
-   {
-    "type": "video",
-    "image": "https://pbs.twimg.com/amplify_video_thumb/2115534257535823872/img/3bIx9XcduxBGi5sr.jpg",
-    "video": "https://video.twimg.com/amplify_video/2115534257535823872/vid/avc1/1920x1080/g06BKTNtAWYgPW_x.mp4"
-   }
-  ],
-  "tools": [
-   "Claude"
-  ]
  },
  {
   "id": "2103069626473341273",
@@ -1712,31 +1549,6 @@
   ]
  },
  {
-  "id": "2079016214534173025",
-  "category": "Web/Interactive",
-  "title": "Little portfolio site made in ChatGPT",
-  "created_at": "2026-07-20T01:31:06.000Z",
-  "likes": 105,
-  "reposts": 1,
-  "views": 6576,
-  "post_url": "https://x.com/LexnLin/status/2079016214534173025",
-  "text": "Made a little portfolio site in @ChatGPTapp \n\nhttps://t.co/kcc45aw6Gu\n#Giveaway https://t.co/es1kTMBYVU",
-  "links": [
-   "https://leonxlnx-portfolio-2026.lexn8.chatgpt.site/"
-  ],
-  "related_posts": [],
-  "media": [
-   {
-    "type": "video",
-    "image": "https://pbs.twimg.com/amplify_video_thumb/2079016115640946688/img/7N6kSL9VpR0jq7xl.jpg",
-    "video": "https://video.twimg.com/amplify_video/2079016115640946688/vid/avc1/1920x1124/zdnGPI426NN4VZGD.mp4"
-   }
-  ],
-  "tools": [
-   "Codex"
-  ]
- },
- {
   "id": "2107207686110531765",
   "category": "Web/Interactive",
   "title": "Claude Opus 5.5 built a whole 3D mansion (~30 rooms, all code/three.js)",
@@ -1840,29 +1652,6 @@
   ]
  },
  {
-  "id": "2110490842716672003",
-  "category": "Web/Interactive",
-  "title": "Tap-to-Fit pricing: pick features, cheapest plan is selected (Opus 5.5)",
-  "created_at": "2026-10-14T22:00:02.000Z",
-  "likes": 89,
-  "reposts": 1,
-  "views": 4942,
-  "post_url": "https://x.com/LexnLin/status/2110490842716672003",
-  "text": "I saw an opportunity for a BETTER pricing section. there has always been a few different plans and a long feature list and YOU had to figure out which subscribtion fits the best \n\nSo I thought, why not make a table and by selecting which features you need, it will always select the cheapest plan for you \n\nI'd call it Tap-to-Fit Pricing section and this little showcase below is made with opus 5.5",
-  "links": [],
-  "related_posts": [],
-  "media": [
-   {
-    "type": "video",
-    "image": "https://pbs.twimg.com/amplify_video_thumb/2110464940066627584/img/jIUAg3nTQhM5TjpG.jpg",
-    "video": "https://video.twimg.com/amplify_video/2110464940066627584/vid/avc1/1920x1080/yhnCj67ImkuhSvjd.mp4"
-   }
-  ],
-  "tools": [
-   "Claude"
-  ]
- },
- {
   "id": "2114005623620980888",
   "category": "Games",
   "title": "Kick the Buddy in 3D by Opus 5.5: spells and weapons, all code",
@@ -1883,29 +1672,6 @@
     "type": "video",
     "image": "https://pbs.twimg.com/amplify_video_thumb/2113997836840751106/img/QmQv-TjwWQuOSEft.jpg",
     "video": "https://video.twimg.com/amplify_video/2113997836840751106/vid/avc1/1280x720/X-R5_IwitJMAmAsC.mp4"
-   }
-  ],
-  "tools": [
-   "Claude"
-  ]
- },
- {
-  "id": "2115245154043097125",
-  "category": "Animations/Videos",
-  "title": "Cinetic motion experiment with Claude Opus 5.5",
-  "created_at": "2026-10-28T00:51:58.000Z",
-  "likes": 79,
-  "reposts": 1,
-  "views": 4361,
-  "post_url": "https://x.com/LexnLin/status/2115245154043097125",
-  "text": "experimenting with claude opus 5.5 and motion\n\nI think the next cinetic update should be pretty awesome and for most launches where you don't have the budget for an expensive motion video you should use cinetic.\n(better than this example ;)) https://t.co/xOmXkGL1JR",
-  "links": [],
-  "related_posts": [],
-  "media": [
-   {
-    "type": "video",
-    "image": "https://pbs.twimg.com/amplify_video_thumb/2115244544769875968/img/dN_we8_w1mFFyLh4.jpg",
-    "video": "https://video.twimg.com/amplify_video/2115244544769875968/vid/avc1/1920x1080/BUXLh0Yz_vbXJ301.mp4"
    }
   ],
   "tools": [
@@ -2400,36 +2166,6 @@
   ]
  },
  {
-  "id": "2118056518096466150",
-  "category": "Animations/Videos",
-  "title": "TasteCode v0.5 launch film, made with Opus 5.5",
-  "created_at": "2026-11-04T19:03:20.000Z",
-  "likes": 333,
-  "reposts": 8,
-  "views": 17402,
-  "post_url": "https://x.com/LexnLin/status/2118056518096466150",
-  "text": "We are releasing TasteCode v0.5 today\n\nIt is one desktop app for your coding agents (Codex, Claude Code, Grok, Cursor), and we're building it for creative work\nwebsites, impressive 3D demos, motion videos, etc\n\nWe are still in beta, but everything's free and opensource for windows + macos :)\nhttps://t.co/Ek4U7lY8BQ",
-  "links": [
-   "https://github.com/Leonxlnx/tastecode",
-   "https://github.com/Leonxlnx/tastecode-v0.5-launch-film"
-  ],
-  "related_posts": [
-   "https://x.com/i/status/2117784696574664862"
-  ],
-  "media": [
-   {
-    "type": "video",
-    "image": "https://pbs.twimg.com/amplify_video_thumb/2118019246345056256/img/DU-yk9Mpak2NQM8V.jpg",
-    "video": "https://video.twimg.com/amplify_video/2118019246345056256/vid/avc1/1920x1080/GnYsd5UN0ruGgUJc.mp4"
-   }
-  ],
-  "tools": [
-   "Claude"
-  ],
-  "poster": "/demos/posters/2118056518096466150.webp",
-  "posterTime": 35
- },
- {
   "id": "2120186998707163533",
   "category": "Web/Interactive",
   "title": "3D basketball court built with Gemini 4 Carbon, no pre-made assets",
@@ -2569,54 +2305,6 @@
   "tools": [
    "Claude"
   ]
- },
- {
-  "id": "2118144657557262530",
-  "category": "Web/Interactive",
-  "title": "tasteskill.dev redesign, built with TasteSkill v2.5 in one prompt, Opus 5.5",
-  "created_at": "2026-11-05T00:53:34.000Z",
-  "likes": 268,
-  "reposts": 2,
-  "views": 8334,
-  "post_url": "https://x.com/LexnLin/status/2118144657557262530",
-  "text": "https://t.co/25T9niev4R redesign is here!\n\nThanks to @itsluneri for the AWESOME design. (y'all gotta follow him, he designs a LOT of good things)\n\nAll animations and full site was then built using tasteskill v2.5 (coming out soon btw) with one prompt :) https://t.co/DaoQlSZ8Yw",
-  "links": [
-   "https://www.tasteskill.dev/"
-  ],
-  "related_posts": [],
-  "media": [
-   {
-    "type": "video",
-    "image": "https://pbs.twimg.com/amplify_video_thumb/2118143982324555776/img/cNeg8nV9DZVGE399.jpg",
-    "video": "https://video.twimg.com/amplify_video/2118143982324555776/vid/avc1/1684x1034/12JfpcofRftzOjx_.mp4"
-   }
-  ],
-  "tools": [
-   "Claude"
-  ]
- },
- {
-  "id": "2116864398568374341",
-  "category": "Web/Interactive",
-  "title": "GitHub profile page",
-  "created_at": "2026-11-01T12:06:16.000Z",
-  "likes": 234,
-  "reposts": 5,
-  "views": 9700,
-  "post_url": "https://x.com/LexnLin/status/2116864398568374341",
-  "text": "I updated my github profile page :)\nhttps://t.co/mFOx071W5a https://t.co/cnJPILDfvd",
-  "links": [
-   "https://github.com/Leonxlnx"
-  ],
-  "related_posts": [],
-  "media": [
-   {
-    "type": "video",
-    "image": "https://pbs.twimg.com/amplify_video_thumb/2116864239453233152/img/XfhPGOcylakHzjFW.jpg",
-    "video": "https://video.twimg.com/amplify_video/2116864239453233152/vid/avc1/1686x1028/CkSgUElhGxALfH3B.mp4"
-   }
-  ],
-  "tools": []
  },
  {
   "id": "2117760169480442201",
@@ -3088,34 +2776,6 @@
   "posterTime": 15
  },
  {
-  "id": "2123924261500846234",
-  "category": "Animations/Videos",
-  "title": "earshot v1: coding agents render sound effects in code",
-  "created_at": "2026-11-20T23:39:39.000Z",
-  "likes": 1627,
-  "reposts": 72,
-  "views": 59075,
-  "post_url": "https://x.com/LexnLin/status/2123924261500846234",
-  "text": "Today I'm launching earshot v1\n\nYour coding agent can now make its own sound effects! You can just prompt and earshot will render the sound in code on your laptop\n\nThis works really well for games, animations, videos and a lot more!\n\nnpx skills add Leonxlnx/earshot\n\nsound on :) https://t.co/GZphKFCGBd",
-  "links": [
-   "https://github.com/Leonxlnx/earshot",
-   "https://leonxlnx.github.io/earshot-site/"
-  ],
-  "related_posts": [
-   "https://x.com/i/status/2123924264395088368"
-  ],
-  "media": [
-   {
-    "type": "video",
-    "image": "https://pbs.twimg.com/amplify_video_thumb/2123915530465681408/img/MGMXGwqlMayjeBQ_.jpg",
-    "video": "https://video.twimg.com/amplify_video/2123915530465681408/vid/avc1/1920x1080/yS6ShJP0-bV8ck5U.mp4"
-   }
-  ],
-  "tools": [],
-  "poster": "/demos/posters/2123924261500846234.webp",
-  "posterTime": 15
- },
- {
   "id": "2128490194730905693",
   "category": "Web/Interactive",
   "title": "Website and app designs made with Gestalt",
@@ -3393,29 +3053,6 @@
   "tools": [],
   "poster": "/demos/posters/2133244776971698626.webp",
   "posterTime": 15
- },
- {
-  "id": "2131464827134759407",
-  "category": "Animations/Videos",
-  "title": "Seaside thermal baths and glass pavilion film by GPT 6.3 Astra",
-  "created_at": "2026-12-11T19:03:10.000Z",
-  "likes": 3357,
-  "reposts": 155,
-  "views": 332289,
-  "post_url": "https://x.com/LexnLin/status/2131464827134759407",
-  "text": "what the FUCK, GPT 6.3 Astra made this \n\nhttps://t.co/Wact6oGptB https://t.co/PfVP7L7by1",
-  "links": [],
-  "related_posts": [],
-  "media": [
-   {
-    "type": "video",
-    "image": "https://pbs.twimg.com/amplify_video_thumb/2131464699619250176/img/kVNrzhUTZp84EH5i.jpg",
-    "video": "https://video.twimg.com/amplify_video/2131464699619250176/vid/avc1/1920x1080/0u6Q3yeJCgDPxpnh.mp4"
-   }
-  ],
-  "tools": [
-   "Codex"
-  ]
  },
  {
   "id": "2131793126889271687",
@@ -3889,38 +3526,6 @@
   "tools": [
    "Codex"
   ]
- },
- {
-  "id": "2134672849898271182",
-  "category": "Web/Interactive",
-  "title": "TasteSkill redesigns: original vs new design, side by side (screenshots)",
-  "created_at": "2026-12-20T15:30:42.000Z",
-  "likes": 281,
-  "reposts": 5,
-  "views": 10444,
-  "post_url": "https://x.com/LexnLin/status/2134672849898271182",
-  "text": "working nonstop on making taste skill better https://t.co/Rn7CCTMIOn",
-  "links": [],
-  "related_posts": [],
-  "media": [
-   {
-    "type": "photo",
-    "image": "https://pbs.twimg.com/media/HZ_hUrmXgAAeFNH.jpg"
-   },
-   {
-    "type": "photo",
-    "image": "https://pbs.twimg.com/media/HZ_hX7mWYAAsoYI.jpg"
-   },
-   {
-    "type": "photo",
-    "image": "https://pbs.twimg.com/media/HZ_haF2WwAAi40R.jpg"
-   },
-   {
-    "type": "photo",
-    "image": "https://pbs.twimg.com/media/HZ_hesmWUAAQHRF.jpg"
-   }
-  ],
-  "tools": []
  },
  {
   "id": "2135493251411096063",
