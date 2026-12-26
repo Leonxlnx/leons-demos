@@ -3380,7 +3380,8 @@
   ],
   "related_posts": [
    "https://x.com/i/status/2133244779928703325",
-   "https://x.com/i/status/2133244781677686892"
+   "https://x.com/i/status/2133244781677686892",
+   "https://x.com/i/status/2134044552264822937"
   ],
   "media": [
    {
@@ -3826,6 +3827,266 @@
     "type": "video",
     "image": "https://pbs.twimg.com/amplify_video_thumb/2133240799441641473/img/wuYWsjTjQpz84JuI.jpg",
     "video": "https://video.twimg.com/amplify_video/2133240799441641473/vid/avc1/3840x2160/Gy9I7I0gCkCbKUvF.mp4"
+   }
+  ],
+  "tools": [
+   "Claude"
+  ]
+ },
+ {
+  "id": "2133691072274391499",
+  "category": "Animations/Videos",
+  "title": "TasteSkill v2.6 launch film, better layouts and a copywriting skill",
+  "created_at": "2026-12-17T22:29:28.000Z",
+  "likes": 3695,
+  "reposts": 171,
+  "views": 204329,
+  "post_url": "https://x.com/LexnLin/status/2133691072274391499",
+  "text": "Today I'm releasing TasteSkill v2.6\n\nWay better layouts, a copywriting skill and clean designs.\n\nhttps://t.co/ByHmn0BZb7 https://t.co/H7DD9RtQgy",
+  "links": [
+   "https://tasteskill.dev/"
+  ],
+  "related_posts": [],
+  "media": [
+   {
+    "type": "video",
+    "image": "https://pbs.twimg.com/amplify_video_thumb/2133687078315597824/img/xs4Cq1Jg1yNSkjLU.jpg",
+    "video": "https://video.twimg.com/amplify_video/2133687078315597824/vid/avc1/1920x1080/ahDlIn8Q455BSJYE.mp4"
+   }
+  ],
+  "tools": []
+ },
+ {
+  "id": "2134053457313333268",
+  "category": "Web/Interactive",
+  "title": "Website designs made with TasteSkill v2.6 and GPT-Astra 6.3 (screenshots)",
+  "created_at": "2026-12-18T22:29:27.000Z",
+  "likes": 136,
+  "reposts": 0,
+  "views": 6199,
+  "post_url": "https://x.com/LexnLin/status/2134053457313333268",
+  "text": "made with TasteSkill v2.6 and GPT-Astra 6.3\n\nTasteSkill v2.6 is also a lot more efficient than the versions before! works best with vague and short prompts.\n\nam working on improving some styles and having the next update out in a week https://t.co/1VcQ6Pc9WY",
+  "links": [],
+  "related_posts": [],
+  "media": [
+   {
+    "type": "photo",
+    "image": "https://pbs.twimg.com/media/HZ2tmaZXcAAp91d.jpg"
+   },
+   {
+    "type": "photo",
+    "image": "https://pbs.twimg.com/media/HZ2tryUWQAAer6J.jpg"
+   },
+   {
+    "type": "photo",
+    "image": "https://pbs.twimg.com/media/HZ2tvtLXIAAkVdD.jpg"
+   },
+   {
+    "type": "photo",
+    "image": "https://pbs.twimg.com/media/HZ2t31BXUAAUEdP.jpg"
+   }
+  ],
+  "tools": [
+   "Codex"
+  ]
+ },
+ {
+  "id": "2134672849898271182",
+  "category": "Web/Interactive",
+  "title": "TasteSkill redesigns: original vs new design, side by side (screenshots)",
+  "created_at": "2026-12-20T15:30:42.000Z",
+  "likes": 281,
+  "reposts": 5,
+  "views": 10444,
+  "post_url": "https://x.com/LexnLin/status/2134672849898271182",
+  "text": "working nonstop on making taste skill better https://t.co/Rn7CCTMIOn",
+  "links": [],
+  "related_posts": [],
+  "media": [
+   {
+    "type": "photo",
+    "image": "https://pbs.twimg.com/media/HZ_hUrmXgAAeFNH.jpg"
+   },
+   {
+    "type": "photo",
+    "image": "https://pbs.twimg.com/media/HZ_hX7mWYAAsoYI.jpg"
+   },
+   {
+    "type": "photo",
+    "image": "https://pbs.twimg.com/media/HZ_haF2WwAAi40R.jpg"
+   },
+   {
+    "type": "photo",
+    "image": "https://pbs.twimg.com/media/HZ_hesmWUAAQHRF.jpg"
+   }
+  ],
+  "tools": []
+ },
+ {
+  "id": "2135493251411096063",
+  "category": "Animations/Videos",
+  "title": "Ad for Claude by Opus 5.6, made with Cinetic",
+  "created_at": "2026-12-22T21:50:41.000Z",
+  "likes": 200,
+  "reposts": 3,
+  "views": 7231,
+  "post_url": "https://x.com/LexnLin/status/2135493251411096063",
+  "text": "Opus 5.6 is really good for making ads\n\nHere's one for Claude https://t.co/jCA8bLnoxg",
+  "links": [
+   "https://github.com/Leonxlnx/cinetic"
+  ],
+  "related_posts": [
+   "https://x.com/i/status/2135493253617041786"
+  ],
+  "media": [
+   {
+    "type": "video",
+    "image": "https://pbs.twimg.com/amplify_video_thumb/2135492964226850816/img/AIV2V5rSJ1SN-jjY.jpg",
+    "video": "https://video.twimg.com/amplify_video/2135492964226850816/vid/avc1/1920x1080/xkJ4vpIJBHGLRPOT.mp4"
+   }
+  ],
+  "tools": [
+   "Claude"
+  ]
+ },
+ {
+  "id": "2135496892213534776",
+  "category": "Web/Interactive",
+  "title": "Websites and creative web design by Opus 5.6",
+  "created_at": "2026-12-22T22:05:09.000Z",
+  "likes": 177,
+  "reposts": 8,
+  "views": 7240,
+  "post_url": "https://x.com/LexnLin/status/2135496892213534776",
+  "text": "websites & creativity with Opus 5.6 https://t.co/p4iHCDmlAW",
+  "links": [],
+  "related_posts": [],
+  "media": [
+   {
+    "type": "video",
+    "image": "https://pbs.twimg.com/amplify_video_thumb/2135496076228440064/img/WxnoW8k4GMhYFILe.jpg",
+    "video": "https://video.twimg.com/amplify_video/2135496076228440064/vid/avc1/1918x1198/e0Wy0HeszeoWEw9O.mp4"
+   },
+   {
+    "type": "video",
+    "image": "https://pbs.twimg.com/amplify_video_thumb/2135496309947711488/img/fRnoFrQ0LCXABp9p.jpg",
+    "video": "https://video.twimg.com/amplify_video/2135496309947711488/vid/avc1/1698x1030/Jra-jE_t2PTB0f9K.mp4"
+   },
+   {
+    "type": "video",
+    "image": "https://pbs.twimg.com/amplify_video_thumb/2135496514159951872/img/B3V0i8170LozL7Ge.jpg",
+    "video": "https://video.twimg.com/amplify_video/2135496514159951872/vid/avc1/1686x1028/ArQBYyOSbFW6FkEg.mp4"
+   },
+   {
+    "type": "video",
+    "image": "https://pbs.twimg.com/amplify_video_thumb/2135496735212396544/img/_-GrbPhuusgwwE27.jpg",
+    "video": "https://video.twimg.com/amplify_video/2135496735212396544/vid/avc1/1696x1030/WWLEkSvcIJWYSXsM.mp4"
+   }
+  ],
+  "tools": [
+   "Claude"
+  ]
+ },
+ {
+  "id": "2135514469845651755",
+  "category": "Animations/Videos",
+  "title": "GPT-Ada motion video made by Opus 5.6",
+  "created_at": "2026-12-22T23:15:00.000Z",
+  "likes": 184,
+  "reposts": 6,
+  "views": 9884,
+  "post_url": "https://x.com/LexnLin/status/2135514469845651755",
+  "text": "wtf, GPT-Ada video made by Opus 5.6 https://t.co/B7R2YiZPAD",
+  "links": [],
+  "related_posts": [],
+  "media": [
+   {
+    "type": "video",
+    "image": "https://pbs.twimg.com/amplify_video_thumb/2135493324672811008/img/mwh46c65wCNVOc50.jpg",
+    "video": "https://video.twimg.com/amplify_video/2135493324672811008/vid/avc1/1920x1080/aHaMy27aDFD2umgL.mp4"
+   }
+  ],
+  "tools": [
+   "Claude"
+  ]
+ },
+ {
+  "id": "2135779173344194869",
+  "category": "Games",
+  "title": "Komorebi: photoreal driving game in a Japanese forest, three.js by Opus 5.6, no 3D assets",
+  "created_at": "2026-12-23T16:46:50.000Z",
+  "likes": 532,
+  "reposts": 39,
+  "views": 34248,
+  "post_url": "https://x.com/LexnLin/status/2135779173344194869",
+  "text": "Opus 5.6 built this driving game in threejs (no 3d assets or textures were used)\n\nI'ts quite big: 16k+ trees, 25k+ ferns and the whole game is one 7.7MB html file\n\nplay it here:\nhttps://t.co/13g0DfTxqa https://t.co/m2kAlbBrxl",
+  "links": [
+   "https://claude.ai/artifact/N68JtM2EuyLAVuCA2VcA23",
+   "https://github.com/Leonxlnx/komorebi"
+  ],
+  "related_posts": [
+   "https://x.com/i/status/2135779175961071815",
+   "https://x.com/i/status/2135446989785661860"
+  ],
+  "media": [
+   {
+    "type": "video",
+    "image": "https://pbs.twimg.com/amplify_video_thumb/2135765527544877056/img/SDJQEF9liyMhs5Zt.jpg",
+    "video": "https://video.twimg.com/amplify_video/2135765527544877056/vid/avc1/3840x2160/9SIIedzp5TBgW3XS.mp4"
+   }
+  ],
+  "tools": [
+   "Claude"
+  ]
+ },
+ {
+  "id": "2136132926387704224",
+  "category": "Animations/Videos",
+  "title": "Nature, redrawn: 30-second 4K nature film by Opus 5.6, landscapes turning into lines and crystals",
+  "created_at": "2026-12-24T16:12:31.000Z",
+  "likes": 218,
+  "reposts": 9,
+  "views": 7705,
+  "post_url": "https://x.com/LexnLin/status/2136132926387704224",
+  "text": "Cooked up these 30 seconds of nature with Opus 5.6 https://t.co/jDvt7Kft9y",
+  "links": [
+   "https://github.com/Leonxlnx/nature-redrawn"
+  ],
+  "related_posts": [
+   "https://x.com/i/status/2136132976505397652"
+  ],
+  "media": [
+   {
+    "type": "video",
+    "image": "https://pbs.twimg.com/amplify_video_thumb/2136131317532168192/img/-b3KCHzeGvzE8enP.jpg",
+    "video": "https://video.twimg.com/amplify_video/2136131317532168192/vid/avc1/3840x2160/xrFjLbtT2hIL2Ac7.mp4"
+   }
+  ],
+  "tools": [
+   "Claude"
+  ]
+ },
+ {
+  "id": "2136610512896917876",
+  "category": "Animations/Videos",
+  "title": "City After Dark: city film in the style of Shanghai/NYC by Opus 5.6, all code",
+  "created_at": "2026-12-25T23:50:17.000Z",
+  "likes": 45,
+  "reposts": 0,
+  "views": 1834,
+  "post_url": "https://x.com/LexnLin/status/2136610512896917876",
+  "text": "City in the style of Shanghai/NYC built with Opus 5.6 https://t.co/yHFtLR1U2a",
+  "links": [
+   "https://github.com/Leonxlnx/city-after-dark"
+  ],
+  "related_posts": [
+   "https://x.com/i/status/2136610514692182044"
+  ],
+  "media": [
+   {
+    "type": "video",
+    "image": "https://pbs.twimg.com/amplify_video_thumb/2136609562677362688/img/4_70feUGu1XWaIfE.jpg",
+    "video": "https://video.twimg.com/amplify_video/2136609562677362688/vid/avc1/1920x1080/lVc2DBtghHmrt1ej.mp4"
    }
   ],
   "tools": [
